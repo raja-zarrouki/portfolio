@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Raja Zarrouki — Ingénieure en informatique spécialisée en développement web et mobile, IoT et intelligence artificielle.">
+  <meta name="theme-color" content="#fafaf9">
+  <title>Raja Zarrouki | Ingénieure en informatique & développeuse logiciel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="competences.css">
+  <link rel="stylesheet" href="parcours.css">
+  <link rel="stylesheet" href="services.css">
+  <link rel="stylesheet" href="navbar.css">
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+  <!-- Icônes (définies une seule fois, utilisées avec <use href="#i-...">) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="M22 10v6"/><path d="m2 10 10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></symbol>
+    <symbol id="i-building" viewBox="0 0 24 24"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4"/><path d="M10 10h4"/><path d="M10 14h4"/><path d="M10 18h4"/></symbol>
+    <symbol id="i-history" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></symbol>
+    <symbol id="i-briefcase" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="7" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M21.801 10A10 10 0 1 1 17 3.335"/><path d="m9 11 3 3L22 4"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.34 1.78.64 2.62a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.46-1.21a2 2 0 0 1 2.11-.45c.84.3 1.72.52 2.62.64A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></symbol>
+  </svg>
+
+  <header class="site-header">
+    <a class="brand brand-lg" href="#home" aria-label="Accueil">
+      <span class="brand-mark" aria-hidden="true">RZ</span>
+      <span class="brand-text"><b>Raja <i>ZARROUKI.</i></b><small>Ingénieure en informatique</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#home" class="active">Accueil</a>
+      <a href="projets.html">Projets</a>
+      <a href="#services">Services</a>
+      <a href="assets/Raja-Zarrouki-CV.pdf" target="_blank" rel="noopener">CV</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero hero2 section" id="home">
+      <div class="hero-top">
+        <div class="hero-copy">
+          <h1>Raja <span class="accent">ZARROUKI</span></h1>
+          <p class="hero-intro">Ingénieure en informatique spécialisée en développement mobile, IoT et intelligence artificielle. Je maîtrise Flutter et Dart pour le développement d’applications mobiles multiplateformes, ainsi que Python, TypeScript et Java. J’ai des compétences en développement Backend, conception d’API REST, gestion de bases de données SQL/NoSQL et intégration de solutions d’intelligence artificielle (Machine Learning, Deep Learning et IA générative). Je possède également une bonne maîtrise des systèmes IoT, de la communication entre applications mobiles, serveurs Backend et objets connectés, ainsi que de l’exploitation des données en temps réel.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#contact">Me contacter <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4z"/></svg></a>
+            <a class="button button-light" href="assets/Raja-Zarrouki-CV.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg> Télécharger mon CV</a>
+          </div>
+        </div>
+        <div class="portrait-wrap">
+          <div class="portrait-frame">
+            <div class="portrait-placeholder"><span>RZ</span><small>AJOUTEZ VOTRE<br>PHOTO PROFESSIONNELLE</small></div>
+            <img class="profile-photo" src="assets/profile.webp" alt="Portrait de Raja Zarrouki" onerror="this.remove()">
+          </div>
+          <div class="portrait-note"><span class="note-line"></span><span>Mobile · IoT · IA</span></div>
+          <div class="decor decor-one"></div><div class="decor decor-two"></div>
+        </div>
+      </div>
+      <div class="tech-wrap">
+        <ul class="tech-grid" aria-label="Technologies que je maîtrise">
+          <li title="Flutter"><img src="assets/tech/flutter.svg" alt="Flutter" loading="lazy" width="36" height="36"></li>
+          <li title="Dart"><img src="assets/tech/dart.svg" alt="Dart" loading="lazy" width="36" height="36"></li>
+          <li title="Python"><img src="assets/tech/python.svg" alt="Python" loading="lazy" width="36" height="36"></li>
+          <li title="TypeScript"><img src="assets/tech/typescript.svg" alt="TypeScript" loading="lazy" width="36" height="36"></li>
+          <li title="Java"><img src="assets/tech/java.svg" alt="Java" loading="lazy" width="36" height="36"></li>
+          <li title="JavaScript"><img src="assets/tech/javascript.svg" alt="JavaScript" loading="lazy" width="36" height="36"></li>
+          <li title="NestJS"><img src="assets/tech/nestjs.svg" alt="NestJS" loading="lazy" width="36" height="36"></li>
+          <li title="FastAPI"><img src="assets/tech/fastapi.svg" alt="FastAPI" loading="lazy" width="36" height="36"></li>
+          <li title="Django"><img src="assets/tech/django.svg" alt="Django" loading="lazy" width="36" height="36"></li>
+          <li title="Node.js"><img src="assets/tech/nodejs.svg" alt="Node.js" loading="lazy" width="36" height="36"></li>
+          <li title="Next.js"><img src="assets/tech/nextjs.svg" alt="Next.js" loading="lazy" width="36" height="36"></li>
+          <li title="Angular"><img src="assets/tech/angular.svg" alt="Angular" loading="lazy" width="36" height="36"></li>
+          <li title="React"><img src="assets/tech/react.svg" alt="React" loading="lazy" width="36" height="36"></li>
+          <li title="MongoDB"><img src="assets/tech/mongodb.svg" alt="MongoDB" loading="lazy" width="36" height="36"></li>
+          <li title="PostgreSQL"><img src="assets/tech/postgresql.svg" alt="PostgreSQL" loading="lazy" width="36" height="36"></li>
+          <li title="MySQL"><img src="assets/tech/mysql.svg" alt="MySQL" loading="lazy" width="36" height="36"></li>
+          <li title="Firebase"><img src="assets/tech/firebase.svg" alt="Firebase" loading="lazy" width="36" height="36"></li>
+          <li title="TensorFlow"><img src="assets/tech/tensorflow.svg" alt="TensorFlow" loading="lazy" width="36" height="36"></li>
+          <li title="Keras"><img src="assets/tech/keras.svg" alt="Keras" loading="lazy" width="36" height="36"></li>
+          <li title="PyTorch"><img src="assets/tech/pytorch.svg" alt="PyTorch" loading="lazy" width="36" height="36"></li>
+          <li title="Scikit-learn"><img src="assets/tech/scikitlearn.svg" alt="Scikit-learn" loading="lazy" width="36" height="36"></li>
+          <li title="OpenCV"><img src="assets/tech/opencv.svg" alt="OpenCV" loading="lazy" width="36" height="36"></li>
+          <li title="Pandas"><img src="assets/tech/pandas.svg" alt="Pandas" loading="lazy" width="36" height="36"></li>
+          <li title="NumPy"><img src="assets/tech/numpy.svg" alt="NumPy" loading="lazy" width="36" height="36"></li>
+          <li title="Hugging Face"><img src="assets/tech/huggingface.svg" alt="Hugging Face" loading="lazy" width="36" height="36"></li>
+          <li title="LangChain"><img src="assets/tech/langchain.svg" alt="LangChain" loading="lazy" width="36" height="36"></li>
+          <li title="Ollama"><img src="assets/tech/ollama.svg" alt="Ollama" loading="lazy" width="36" height="36"></li>
+          <li title="MQTT"><img src="assets/tech/mqtt.svg" alt="MQTT" loading="lazy" width="36" height="36"></li>
+          <li title="Node-RED"><img src="assets/tech/nodered.svg" alt="Node-RED" loading="lazy" width="36" height="36"></li>
+          <li title="ESP32"><img src="assets/tech/espressif.svg" alt="ESP32" loading="lazy" width="36" height="36"></li>
+          <li title="Arduino"><img src="assets/tech/arduino.svg" alt="Arduino" loading="lazy" width="36" height="36"></li>
+          <li title="Raspberry Pi"><img src="assets/tech/raspberrypi.svg" alt="Raspberry Pi" loading="lazy" width="36" height="36"></li>
+          <li title="Docker"><img src="assets/tech/docker.svg" alt="Docker" loading="lazy" width="36" height="36"></li>
+          <li title="Git"><img src="assets/tech/git.svg" alt="Git" loading="lazy" width="36" height="36"></li>
+          <li title="GitHub"><img src="assets/tech/github.svg" alt="GitHub" loading="lazy" width="36" height="36"></li>
+          <li title="GitLab"><img src="assets/tech/gitlab.svg" alt="GitLab" loading="lazy" width="36" height="36"></li>
+          <li title="GitHub Actions"><img src="assets/tech/githubactions.svg" alt="GitHub Actions" loading="lazy" width="36" height="36"></li>
+          <li title="Postman"><img src="assets/tech/postman.svg" alt="Postman" loading="lazy" width="36" height="36"></li>
+          <li title="Swagger"><img src="assets/tech/swagger.svg" alt="Swagger" loading="lazy" width="36" height="36"></li>
+          <li title="Figma"><img src="assets/tech/figma.svg" alt="Figma" loading="lazy" width="36" height="36"></li>
+          <li title="Linux"><img src="assets/tech/linux.svg" alt="Linux" loading="lazy" width="36" height="36"></li>
+          <li title="Azure"><img src="assets/tech/azure.svg" alt="Azure" loading="lazy" width="36" height="36"></li>
+          <li title="Jira"><img src="assets/tech/jira.svg" alt="Jira" loading="lazy" width="36" height="36"></li>
+          <li title="Google Colab"><img src="assets/tech/googlecolab.svg" alt="Google Colab" loading="lazy" width="36" height="36"></li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="ap-layout">
+      <section class="ap-left" id="about">
+        <div class="parcours-head">
+          <div>
+            <div class="parcours-kicker"><span></span>À PROPOS</div>
+            <h2>À propos</h2>
+          </div>
+        </div>
+        <p class="ap-text">Ingénieure en informatique, j’ai une formation en génie logiciel et en systèmes connectés. Mon expérience couvre le développement d’applications web et mobiles, la conception d’API REST, la gestion de bases de données et l’intégration de techniques d’intelligence artificielle.</p>
+        <p class="ap-text">À travers mes projets académiques et mes stages, j’ai travaillé avec Flutter, TypeScript, Python, NestJS et FastAPI, ainsi qu’avec le machine learning, le deep learning et la génération augmentée par récupération (RAG). Rigoureuse et polyvalente, je souhaite contribuer à des solutions numériques performantes et évolutives.</p>
+        <div class="ap-info">
+          <div class="ap-item"><span class="ap-ico"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg></span><div><small>Localisation</small><b>Tunis, Tunisie</b></div></div>
+          <div class="ap-item"><span class="ap-ico green"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span><div><small>Disponibilité</small><b><i class="dot"></i>Disponible</b></div></div>
+          <div class="ap-item"><span class="ap-ico grey"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg></span><div><small>E-mail</small><b><a href="mailto:rajazarruki@gmail.com">rajazarruki@gmail.com</a></b></div></div>
+        </div>
+      </section>
+
+      <section class="ap-right" id="parcours">
+        <div class="parcours-head">
+          <div>
+            <div class="parcours-kicker"><span></span>PARCOURS</div>
+            <h2>Parcours</h2>
+          </div>
+          <div class="parcours-badge"><svg class="ic" aria-hidden="true"><use href="#i-history"/></svg></div>
+        </div>
+        <div class="tabs" role="tablist" aria-label="Parcours">
+          <button class="tab active" role="tab" id="tab-exp" aria-selected="true" aria-controls="panel-exp"><svg class="ic" aria-hidden="true"><use href="#i-briefcase"/></svg> Expérience professionnelle</button>
+          <button class="tab" role="tab" id="tab-edu" aria-selected="false" aria-controls="panel-edu" tabindex="-1"><svg class="ic" aria-hidden="true"><use href="#i-cap"/></svg> Formation</button>
+        </div>
+        <div class="pc-list" id="panel-exp" role="tabpanel" aria-labelledby="tab-exp">
+            <article class="pc">
+              <span class="pc-node"><svg class="ic" aria-hidden="true"><use href="#i-briefcase"/></svg></span>
+              <div class="pc-card">
+                <p class="pc-date"><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg> Fév – juin 2026</p>
+                <h3><svg class="ic" aria-hidden="true"><use href="#i-briefcase"/></svg> Stage de fin d’études</h3>
+                <p class="pc-org"><svg class="ic" aria-hidden="true"><use href="#i-building"/></svg> Innovega, Tunis</p>
+                <hr>
+                <p class="pc-desc">Conception d’un écosystème IoT pour l’irrigation agricole et la détection du stress hydrique des oliviers : deux applications Flutter (MVVM), API REST NestJS, données temps réel via MQTT, LoRa et ESP32.</p>
+              </div>
+            </article>
+            <article class="pc">
+              <span class="pc-node"><svg class="ic" aria-hidden="true"><use href="#i-briefcase"/></svg></span>
+              <div class="pc-card">
+                <p class="pc-date"><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg> Juin – sept. 2025</p>
+                <h3><svg class="ic" aria-hidden="true"><use href="#i-briefcase"/></svg> Stagiaire full stack</h3>
+                <p class="pc-org"><svg class="ic" aria-hidden="true"><use href="#i-building"/></svg> AZERTYUI, France</p>
+                <hr>
+                <p class="pc-desc">Plateforme de gestion de projets avec assistant IA : Next.js, Django, FastAPI, PostgreSQL, assistant DeepSeek/OpenRouter et pipeline CI/CD avec GitHub Actions.</p>
+              </div>
+            </article>
+            <article class="pc">
+              <span class="pc-node"><svg class="ic" aria-hidden="true"><use href="#i-briefcase"/></svg></span>
+              <div class="pc-card">
+                <p class="pc-date"><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg> Juil. – sept. 2024</p>
+                <h3><svg class="ic" aria-hidden="true"><use href="#i-briefcase"/></svg> Stage d’été · Développement mobile</h3>
+                <p class="pc-org"><svg class="ic" aria-hidden="true"><use href="#i-building"/></svg> Converge Innov, Sousse</p>
+                <hr>
+                <p class="pc-desc">Plateforme de gestion et de réservation d’événements : applications Flutter client et administrateur avec Firebase, en français, arabe et anglais.</p>
+              </div>
+            </article>
+            <article class="pc">
+              <span class="pc-node"><svg class="ic" aria-hidden="true"><use href="#i-briefcase"/></svg></span>
+              <div class="pc-card">
+                <p class="pc-date"><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg> Fév – mai 2023</p>
+                <h3><svg class="ic" aria-hidden="true"><use href="#i-briefcase"/></svg> Stage · IoT et développement web</h3>
+                <p class="pc-org"><svg class="ic" aria-hidden="true"><use href="#i-building"/></svg> Smart Ways Innovation, Sfax</p>
+                <hr>
+                <p class="pc-desc">Système de surveillance de la vigilance des conducteurs : reconnaissance faciale, détection de fatigue, alertes en temps réel et tableau de bord web (Angular, Node.js, Raspberry Pi).</p>
+              </div>
+            </article>
+            <article class="pc">
+              <span class="pc-node"><svg class="ic" aria-hidden="true"><use href="#i-briefcase"/></svg></span>
+              <div class="pc-card">
+                <p class="pc-date"><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg> Août 2022</p>
+                <h3><svg class="ic" aria-hidden="true"><use href="#i-briefcase"/></svg> Stage d’été · Gestion de projet</h3>
+                <p class="pc-org"><svg class="ic" aria-hidden="true"><use href="#i-building"/></svg> STAR, Tunis</p>
+                <hr>
+                <p class="pc-desc">Gestion d’un projet de gestion des clients en Scrum : backlog, réunions et revues de sprint, avec Jira.</p>
+              </div>
+            </article>
+        </div>
+        <div class="pc-list" id="panel-edu" role="tabpanel" aria-labelledby="tab-edu" hidden>
+            <article class="pc">
+              <span class="pc-node"><svg class="ic" aria-hidden="true"><use href="#i-cap"/></svg></span>
+              <div class="pc-card">
+                <p class="pc-date"><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg> 2023 – 2026</p>
+                <h3><svg class="ic" aria-hidden="true"><use href="#i-cap"/></svg> Diplôme national d’ingénieur en informatique</h3>
+                <p class="pc-org"><svg class="ic" aria-hidden="true"><use href="#i-building"/></svg> EPI Digital School, Sousse</p>
+                <hr>
+                <p class="pc-desc">Spécialité : Internet des objets et programmation robotique.</p>
+              </div>
+            </article>
+            <article class="pc">
+              <span class="pc-node"><svg class="ic" aria-hidden="true"><use href="#i-cap"/></svg></span>
+              <div class="pc-card">
+                <p class="pc-date"><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg> 2020 – 2023</p>
+                <h3><svg class="ic" aria-hidden="true"><use href="#i-cap"/></svg> Licence en ingénierie des systèmes informatiques</h3>
+                <p class="pc-org"><svg class="ic" aria-hidden="true"><use href="#i-building"/></svg> ISIG Kairouan</p>
+                <hr>
+                <p class="pc-desc">Spécialité : IoT et systèmes embarqués.</p>
+              </div>
+            </article>
+        </div>
+      </section>
+    </div>
+
+    <section class="section certifications-section" id="certifications">
+      <div class="section-heading">
+        <div><div class="section-kicker">03 / CERTIFICATIONS</div><h2>Certifications</h2></div>
+        <p>Des formations complémentaires<br>pour approfondir mes compétences.</p>
+      </div>
+      <div class="certifications-grid">
+        <article class="certification-card"><span class="certification-icon"><svg class="ic" aria-hidden="true"><use href="#i-award"/></svg></span><div><p class="certification-date">Décembre 2024</p><h3>AWS Academy Cloud Foundations</h3><p>AWS Academy</p></div></article>
+        <article class="certification-card"><span class="certification-icon"><svg class="ic" aria-hidden="true"><use href="#i-award"/></svg></span><div><p class="certification-date">Décembre 2024</p><h3>Fondamentaux de Microsoft Azure</h3><p>Microsoft</p></div></article>
+        <article class="certification-card"><span class="certification-icon"><svg class="ic" aria-hidden="true"><use href="#i-award"/></svg></span><div><p class="certification-date">Novembre 2024</p><h3>Applications de l’IA pour la maintenance prédictive</h3><p>NVIDIA</p></div></article>
+        <article class="certification-card"><span class="certification-icon"><svg class="ic" aria-hidden="true"><use href="#i-award"/></svg></span><div><p class="certification-date">Novembre 2024</p><h3>Fondamentaux de l’industrie 4.0</h3><p>Novation City</p></div></article>
+        <article class="certification-card"><span class="certification-icon"><svg class="ic" aria-hidden="true"><use href="#i-award"/></svg></span><div><p class="certification-date">Janvier et juin 2024</p><h3>Cisco CCNA académique — niveaux 1 et 2</h3><p>Cisco</p></div></article>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="sk-kicker">COMPÉTENCES</div>
+      <h2>Mon savoir-faire</h2>
+      <p class="sk-sub">Les technologies et domaines que je maîtrise.</p>
+      <div class="sk-wrap">
+        <button class="sk-arrow prev" type="button" aria-label="Domaines précédents">‹</button>
+        <div class="sk-track" id="sk-track" tabindex="0" role="region" aria-label="Compétences par domaine"></div>
+        <button class="sk-arrow next" type="button" aria-label="Domaines suivants">›</button>
+      </div>
+    </section>
+
+    <section class="section services-section" id="services">
+      <div class="sv-kicker">SERVICES</div>
+      <h2>Ce que je peux faire pour vous</h2>
+      <p class="sv-sub">Des prestations adaptées à vos besoins.</p>
+      <div class="sv-wrap">
+        <button class="sv-arrow prev" type="button" aria-label="Services précédents">‹</button>
+        <div class="sv-track" id="sv-track" tabindex="0" role="region" aria-label="Services proposés"></div>
+        <button class="sv-arrow next" type="button" aria-label="Services suivants">›</button>
+      </div>
+    </section>
+
+    <dialog id="sv-dialog" class="sv-dialog" aria-labelledby="sv-dtitle">
+      <button class="sv-close" id="sv-close" type="button" aria-label="Fermer">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+      <div id="sv-dbody"></div>
+    </dialog>
+
+
+    <section class="section projects-section" id="projects">
+      <div class="section-heading"><div><div class="section-kicker">05 / RÉALISATIONS</div><h2>Des projets qui rendent<br>les idées concrètes.</h2></div><p>Captures, vidéos et technologies<br>de chaque projet.</p></div>
+      <a class="button button-primary projects-cta" href="projets.html">Voir tous mes projets →</a>
+    </section>
+
+    <section class="ct-section" id="contact">
+      <div class="ct-left">
+        <div class="ct-kicker"><span></span>CONTACT</div>
+        <h2>Travaillons ensemble</h2>
+        <p class="ct-lead">Une question, un projet ou une opportunité ? N’hésitez pas à me contacter.</p>
+        <span class="ct-badge"><i></i>Disponible</span>
+        <ul class="ct-list">
+          <li><a class="ct-row" href="mailto:rajazarruki@gmail.com"><span class="ct-ico"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg></span><div><small>E-mail</small><b>rajazarruki@gmail.com</b></div><span class="ct-go"><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></span></a></li>
+          <li><a class="ct-row" href="tel:+21655969227"><span class="ct-ico"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg></span><div><small>Téléphone</small><b>+216 55 969 227</b></div><span class="ct-go"><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></span></a></li>
+          <li><div class="ct-row"><span class="ct-ico"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg></span><div><small>Localisation</small><b>Tunis, Tunisie</b></div></div></li>
+        </ul>
+        <hr class="ct-sep">
+        <p class="ct-also">Retrouvez-moi aussi sur</p>
+        <div class="ct-social">
+          <a href="https://github.com/raja-zarrouki" target="_blank" rel="noopener"><img src="assets/tech/github.svg" alt="" width="22" height="22"> GitHub <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a href="https://linkedin.com/in/raja-zarrouki" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="5" fill="#0A66C2"/><path fill="#fff" d="M6.94 9.5H4.2V19h2.74V9.5zM5.57 5a1.6 1.6 0 1 0 0 3.2 1.6 1.6 0 0 0 0-3.2zM19.8 13.7c0-2.5-1.3-4.4-3.6-4.4-1.2 0-2 .6-2.4 1.2V9.5h-2.7V19h2.7v-5.1c0-1.3.6-2.2 1.7-2.2 1.1 0 1.6.8 1.6 2.2V19h2.7v-5.3z"/></svg> LinkedIn <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+        <p class="ct-delay"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg> Délai de réponse : sous 24 à 48 heures</p>
+      </div>
+
+      <div class="ct-card">
+        <div class="ct-head">
+          <span class="ct-ico"><svg class="ic" aria-hidden="true"><use href="#i-send"/></svg></span>
+          <div><h3>Envoyez-moi un message</h3><p>Je réponds généralement sous 24 à 48 heures.</p></div>
+        </div>
+        <form id="ct-form" novalidate>
+          <div class="ct-grid">
+            <div class="ct-field"><label for="ct-name">Nom complet</label><div class="ct-input"><svg class="ic" aria-hidden="true"><use href="#i-user"/></svg><input id="ct-name" name="name" type="text" autocomplete="name" required maxlength="100"></div></div>
+            <div class="ct-field"><label for="ct-email">Adresse e-mail</label><div class="ct-input"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg><input id="ct-email" name="email" type="email" autocomplete="email" required maxlength="150"></div></div>
+          </div>
+          <div class="ct-field"><label for="ct-subject">Objet</label><div class="ct-input"><svg class="ic" aria-hidden="true"><use href="#i-tag"/></svg><input id="ct-subject" name="subject" type="text" required maxlength="150"></div></div>
+          <div class="ct-field"><label for="ct-message">Message</label><textarea id="ct-message" name="message" required maxlength="3000"></textarea><span class="ct-count" id="ct-count">0 / 3000</span></div>
+          <input class="ct-hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="ct-foot">
+            <p class="ct-status" id="ct-status" role="status" aria-live="polite"></p>
+            <button class="ct-send" id="ct-send" type="submit"><svg class="ic" aria-hidden="true"><use href="#i-send"/></svg> Envoyer le message</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <footer class="site-foot"><span>RAJA ZARROUKI</span><span>© <span id="year"></span> · Fait avec soin.</span><a href="#home">Retour en haut ↑</a></footer>
+  </main>
+  <script src="script.js"></script>
+  <script src="competences.js"></script>
+  <script src="services.js"></script>
+  <script src="contact.js"></script>
+</body>
+</html>

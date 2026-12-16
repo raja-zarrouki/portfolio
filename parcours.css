@@ -1,0 +1,17 @@
+/* ===== À propos (gauche) + Parcours (droite) ===== */
+.ap-layout{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:clamp(36px,6vw,90px);max-width:1400px;margin:0 auto;padding:100px max(6vw,24px);align-items:start}
+.ap-left .parcours-head,.ap-right .parcours-head{margin-bottom:34px;min-height:82px}
+.ap-text{font-size:clamp(16px,1.3vw,18.5px);line-height:1.8;color:#475569;margin:0 0 26px;max-width:640px}
+.ap-info{display:grid;gap:18px;margin-top:38px}
+.ap-item{display:flex;align-items:center;gap:16px}
+.ap-ico{width:50px;height:50px;flex:none;border-radius:16px;display:flex;align-items:center;justify-content:center;background:#eef0fd;color:#4f46e5}
+.ap-ico .ic{width:22px;height:22px}
+.ap-ico.green{background:#dcf5ea;color:#059669}
+.ap-ico.grey{background:#eef1f6}
+.ap-item small{display:block;font-size:13px;line-height:1.4;color:#64748b}
+.ap-item b{font-size:19px;font-weight:700;color:#0f172a}
+.ap-item b a:hover{color:#4f46e5}
+.dot{display:inline-block;width:8px;height:8px;margin-right:8px;border-radius:50%;background:#10b981;vertical-align:middle}
+.ap-right .pc-card{transition:border-color .2s,box-shadow .2s}
+.ap-right .pc-card:hover{border-color:#6366f1;box-shadow:0 10px 26px #4f46e51a}
+@media(max-width:960px){.ap-layout{grid-template-columns:1fr;gap:56px;padding-top:64px;padding-bottom:64px}.ap-left .parcours-head,.ap-right .parcours-head{min-height:0}}

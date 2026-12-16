@@ -1,0 +1,49 @@
+/* ===== Services (carrousel de cartes) ===== */
+.services-section{max-width:1500px}
+.sv-kicker{font-size:13px;font-weight:700;letter-spacing:.22em;color:#4f46e5}
+.services-section h2{font:800 clamp(32px,4.6vw,46px)/1.15 Manrope,sans-serif;letter-spacing:-.04em;margin:12px 0 14px;color:#0f172a}
+.sv-sub{font-size:18px;color:#475569;margin:0 0 42px}
+.sv-wrap{position:relative}
+.sv-track{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:6px 4px 24px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.sv-track::-webkit-scrollbar{display:none}
+.sv-track:focus-visible{outline:2px solid #4f46e5;outline-offset:4px;border-radius:26px}
+.sv-card{flex:0 0 min(358px,86vw);scroll-snap-align:start;display:flex;flex-direction:column;padding:28px;border:1px solid #e2e8f0;border-radius:28px;background:radial-gradient(circle at 100% 0,#eef0fd 0,#fff 46%);box-shadow:0 6px 20px #0f172a08;transition:transform .25s,box-shadow .25s,border-color .25s}
+.sv-card:hover{transform:translateY(-4px);border-color:#c7d2fe;box-shadow:0 18px 36px #4f46e51a}
+.sv-ico{width:64px;height:64px;border-radius:18px;display:flex;align-items:center;justify-content:center;margin-bottom:26px;box-shadow:inset 0 0 0 1px #ffffffaa}
+.sv-ico img{width:40px;height:40px;object-fit:contain}
+.sv-card h3{margin:0 0 16px;font:600 21px/1.5 Manrope,sans-serif;letter-spacing:-.02em;color:#0f172a;min-height:63px}
+.sv-card p{margin:0 0 24px;font-size:15.5px;line-height:2;color:#475569;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.sv-card{position:relative}
+.sv-link{margin-top:auto;display:inline-flex;align-items:center;gap:10px;padding:0;border:0;background:none;font:600 16px "DM Sans",sans-serif;color:#4f46e5;cursor:pointer;text-align:left}
+.sv-link::after{content:"";position:absolute;inset:0;border-radius:28px}
+.sv-link svg{transition:transform .2s}
+.sv-link:hover svg{transform:translateX(4px)}
+.sv-arrow{position:absolute;top:50%;z-index:2;width:44px;height:44px;border-radius:50%;border:1px solid #e2e8f0;background:#fff;color:#0f172a;font-size:24px;line-height:1;cursor:pointer;box-shadow:0 8px 20px #0f172a1f;transition:opacity .2s,transform .2s}
+.sv-arrow.prev{left:-14px}.sv-arrow.next{right:-14px}
+.sv-arrow:hover:not(:disabled){transform:scale(1.07);color:#4f46e5}
+.sv-arrow:disabled{opacity:0;pointer-events:none}
+.sv-arrow:focus-visible,.sv-link:focus-visible{outline:2px solid #4f46e5;outline-offset:3px;border-radius:8px}
+@media(max-width:700px){.sv-arrow{display:none}.sv-card{padding:24px}.sv-card h3{min-height:0}}
+@media(prefers-reduced-motion:reduce){.sv-track{scroll-behavior:auto}.sv-card,.sv-link svg{transition:none}}
+
+/* Fenêtre de détail d'un service */
+.sv-dialog{width:min(640px,calc(100% - 28px));max-height:calc(100% - 28px);padding:0;border:0;border-radius:28px;background:#fff;color:#0f172a;box-shadow:0 30px 80px #0f172a55;overflow:auto}
+.sv-dialog::backdrop{background:#0f172acc;backdrop-filter:blur(4px)}
+.sv-close{position:absolute;top:14px;right:14px;width:42px;height:42px;border:0;border-radius:12px;background:#f1f5f9;color:#0f172a;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.sv-close:hover{background:#e2e8f0}
+#sv-dbody{padding:34px 34px 32px}
+#sv-dbody .sv-ico{margin-bottom:20px}
+#sv-dbody h3{margin:0 0 14px;padding-right:40px;font:700 clamp(22px,3.4vw,27px)/1.3 Manrope,sans-serif;letter-spacing:-.03em}
+.sv-dlead{margin:0 0 22px;font-size:16px;line-height:1.85;color:#475569}
+#sv-dbody h4{margin:0 0 10px;font:700 13px "DM Sans",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#4f46e5}
+.sv-points{margin:0 0 22px;padding-left:20px;font-size:15.5px;line-height:1.85;color:#334155}
+.sv-tags{list-style:none;margin:0 0 26px;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.sv-tags li{padding:5px 13px;border:1px solid #e2e8f0;border-radius:99px;font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#334155}
+.sv-actions{display:flex;flex-wrap:wrap;gap:10px}
+.sv-btn{padding:12px 18px;border:1px solid #e2e8f0;border-radius:12px;background:#fff;font:600 14px "DM Sans",sans-serif;color:#0f172a;cursor:pointer;transition:border-color .2s,color .2s}
+.sv-btn:hover{border-color:#4f46e5;color:#4f46e5}
+.sv-btn.main{background:#4f46e5;border-color:#4f46e5;color:#fff}
+.sv-btn.main:hover{color:#fff;background:#4338ca}
+.sv-addr{margin:14px 0 0;font-size:14px;color:#64748b}
+.sv-close:focus-visible,.sv-btn:focus-visible{outline:2px solid #4f46e5;outline-offset:2px}
+@media(max-width:620px){#sv-dbody{padding:26px 20px 24px}.sv-btn{width:100%;text-align:center}}
