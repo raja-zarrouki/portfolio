@@ -13,10 +13,7 @@ const SERVICES = [
     text: "Conception et développement d’applications mobiles multiplateformes avec Flutter et Dart : architecture MVVM, interfaces multilingues, notifications temps réel et intégration d’API.",
     points: ["Une seule base de code pour Android et iOS.", "Architecture MVVM modulaire et maintenable.", "Applications multilingues (français, anglais, arabe).", "Notifications en temps réel, authentification et synchronisation avec Firebase ou une API REST."],
     tech: ["Flutter", "Dart", "Firebase", "MVVM", "Figma"] },
-  { title: "Backend et API REST", logo: "nestjs", tint: "#fde7ec",
-    text: "Création d’API REST robustes et documentées avec NestJS, FastAPI ou Django, connectées à des bases de données SQL et NoSQL (PostgreSQL, MongoDB, Firebase).",
-    points: ["Conception d’API REST claires, documentées avec Swagger.", "Modélisation et intégration de bases SQL et NoSQL.", "Services backend qui communiquent avec vos applications web, mobiles et objets connectés.", "Conteneurisation avec Docker."],
-    tech: ["NestJS", "FastAPI", "Django", "PostgreSQL", "MongoDB", "Swagger"] },
+  
   { title: "Applications web full stack", logo: "nextjs", tint: "#eef0f5",
     text: "Développement de plateformes web complètes avec Next.js ou Angular et un backend sur mesure, avec un workflow Git collaboratif et une chaîne CI/CD.",
     points: ["Frontend moderne et responsive (Next.js, Angular).", "Backend et base de données adaptés à votre besoin.", "Workflow Git avec branches, Pull Requests et revues de code.", "Tests et déploiement automatisés."],
